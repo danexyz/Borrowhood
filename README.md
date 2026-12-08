@@ -13,8 +13,8 @@ Borrowhood is a campus sharing platform for Bulacan State University (BulSU) stu
 
 1. Install a supported Node.js LTS version; this project requires Node.js 22.12 or later.
 2. Copy `.env.example` to `.env` on your computer.
-3. Install dependencies with `pnpm install --frozen-lockfile`.
-4. Start the development server with `pnpm dev`.
+3. Install dependencies with `npm install`.
+4. Start the development server with `npm run dev`.
 5. Open `http://127.0.0.1:5173` in your browser.
 
 Stack: React 19, Vite 7, and the Supabase JavaScript client.
